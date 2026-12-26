@@ -110,7 +110,7 @@
 .\start-spider.ps1 -Suits 2 -Route strong-max   # 2 花色主力档（支持 -BudgetUs 调节单步预算）
 ```
 
-在 6 秒内切回游戏窗口即可接管当前牌局（`.\start-spider.ps1 -Resume` 续局，日志保存在 `results\live-games`）。运行 `.\start-spider.ps1 -Check` 可离线复核存档的四花色胜局实证。[桌面控制说明](docs/04-桌面接入.md) · [验收结果](results/microsoft-live/evidence.json) · [结算截图](results/microsoft-live/congratulations.png)
+在 6 秒内切回游戏窗口即可接管当前牌局（`.\start-spider.ps1 -Resume` 续局，日志保存在 `results\live-games`）。运行 `.\start-spider.ps1 -Check` 可离线复核存档的四花色胜局实证。[验收结果](results/microsoft-live/evidence.json) · [结算截图](results/microsoft-live/congratulations.png)
 
 ### GUI 启动器与免环境打包
 
@@ -126,10 +126,6 @@
 .\package.ps1
 ```
 
-## Colab 批量评测与神经网络训练
-
-大样本多核 CPU 同牌评测与 `SPV4` 价值网络训练脚本位于 [colab/](colab/)（`01_cpu_stage1_m0_m1.ipynb` 至 `07_cpu_m3_eval_and_m4_final.ipynb` 及 `phase4_colab.ipynb`），核心编排入口为 [experiments/colab_phase4.py](experiments/colab_phase4.py)。
-
 ## 项目结构
 
 | 目录 | 说明 |
@@ -139,11 +135,9 @@
 | [spider/](spider/) | Python API、`SpiderEnv`（Gymnasium）、策略路由、桌面控制与 GUI 启动器 |
 | [reference/](reference/) | 上游 `daniel-ziegler/spider` 只读对照适配器（仅接收公开牌面） |
 | [benchmarks/](benchmarks/) | 上游提交/哈希锁与冻结测试集清单 |
-| [experiments/](experiments/) | 构建、成对评测、Colab 训练编排、独立 JS 重放与实机验收脚本 |
-| [colab/](colab/) | 多核 CPU 评测与 GPU 价值网络训练 Notebooks |
+| [experiments/](experiments/) | 构建、成对评测、独立 JS 重放与实机验收脚本 |
 | [profiles/](profiles/) | 微软纸牌合集经典主题字形模板与盘面坐标 |
 | [tests/](tests/) | C++ / Rust / Python 单元测试与隔离回归测试 |
-| [docs/](docs/) | 技术路线、架构、评测协议、桌面接入与实测报告 |
 | [results/](results/) | 保留的实机验收证据、汇总统计与独立重放报告（大体积逐局轨迹与本地对局日志默认忽略） |
 
 ## Python 与 Gymnasium 接口
@@ -165,13 +159,7 @@ with Policy("strong-fast", budget_us=250_000) as player:
         game.play(move)
 ```
 
-Gymnasium 环境入口为 `spider.gym_env.SpiderEnv`（严格模式 1,301 动作与 `info["action_mask"]`，`undo=True` 启用游戏内撤销）。更多设计与历史对比见：
-- [技术路线比较](docs/01-技术路线.md)
-- [架构与开发里程碑](docs/02-架构与里程碑.md)
-- [评测协议与种子](docs/03-评测协议.md)
-- [历史 20 ms 实验记录](docs/05-实测结果.md)
-- [上游同牌基准与最新实测](docs/06-上游基准与动态推理.md)
-- [CPU 同牌评测说明](docs/07-CPU同牌评测.md)
+Gymnasium 环境入口为 `spider.gym_env.SpiderEnv`（严格模式 1,301 动作与 `info["action_mask"]`，`undo=True` 启用游戏内撤销）。
 
 ## 致谢与开源协议（License）
 
