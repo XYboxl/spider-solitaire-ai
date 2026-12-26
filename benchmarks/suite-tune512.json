@@ -1,0 +1,7 @@
+{
+  "name": "tune512",
+  "suits": 4,
+  "first": 9100001,
+  "count": 512,
+  "limit": 5000
+}

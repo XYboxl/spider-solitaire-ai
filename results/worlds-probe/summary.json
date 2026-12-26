@@ -1,0 +1,70 @@
+{
+  "config": {
+    "split": "test",
+    "start": 9400001,
+    "games": 24,
+    "limit": 5000,
+    "budget_us": 250000,
+    "deadline_ms": null,
+    "deal_source": "ziegler",
+    "suits": [
+      4
+    ],
+    "routes": [
+      10
+    ],
+    "above_normal": false,
+    "games_scheduler": false,
+    "undo": false
+  },
+  "dll_sha256": "0b59a8b66adf1f6a26a274cf77f742fbd7a8004e70ea0f41e136da7e1ed23ab4",
+  "groups": [
+    {
+      "suits": 4,
+      "route": 10,
+      "model_route": 10,
+      "n": 24,
+      "win_rate": 0.2916666666666667,
+      "mean_sets": 2.75,
+      "mean_steps": 179.16666666666666,
+      "mean_game_ms": 4040.4504916666665,
+      "mean_undos": 0.0,
+      "deadlock_rate": 0.041666666666666664,
+      "outcomes": {
+        "give_up": 16,
+        "win": 7,
+        "deadlock": 1
+      },
+      "policy": {
+        "mean_ms": 22.401721162790697,
+        "p99_ms": 250.3409,
+        "max_ms": 622.1902,
+        "violations": 0
+      },
+      "step": {
+        "mean_ms": 22.520639674418607,
+        "p99_ms": 250.3921,
+        "max_ms": 622.2386,
+        "violations": 0
+      }
+    }
+  ],
+  "acceptance": {
+    "threshold_ms": null,
+    "comparison": "timing reported",
+    "measured_steps": 4300,
+    "violations": 0,
+    "passed": true
+  },
+  "paired": [],
+  "reference": {
+    "upstream": "https://github.com/daniel-ziegler/spider",
+    "commit": "ebdefd6dda58375d32a6bd1fbdbe94774e5ba582",
+    "rustc": "rustc 1.88.0 (6b00bc388 2025-06-23)",
+    "dll": "spider_ziegler.dll",
+    "dll_sha256": "86c58029e9e132c0e42f834b7cfed4ce847c5e495ed71b36fb9f2969ccff8c56",
+    "bridge_sha256": "754a14529625a7b93f6d9fd411914b8cb93c8cd71c25439e369109ba4de24fa6",
+    "baseline": "ziegler-lines.exe",
+    "baseline_sha256": "8d795af7dca3340115e5a779cd054c1b502ab451f9cfd15e35d996d19e2fb4f4"
+  }
+}

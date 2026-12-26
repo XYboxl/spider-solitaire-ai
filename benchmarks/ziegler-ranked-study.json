@@ -1,0 +1,16 @@
+{
+  "upstream_commit": "ebdefd6dda58375d32a6bd1fbdbe94774e5ba582",
+  "upstream_player": "unmodified Rust lines::play with LineConfig::for_suits, no oracle",
+  "arms": ["upstream","ranked","legacy"],
+  "rules": "104 cards, no undo, no deals with empty columns; all arms play the same upstream shuffle",
+  "limit": 5000,
+  "dynamic_max_target_us": 250000,
+  "legacy_budget_us": 1000,
+  "deals": [
+    {"suits":4,"first":9400001,"count":100},
+    {"suits":2,"first":9400001,"count":24},
+    {"suits":1,"first":9400001,"count":24}
+  ],
+  "selection": "Frozen before these seeds. Keep the standard line search at normal budgets for multi-suit games; use upstream's trained contrast ranker only with four suits and at most one row left. Margin 0.04. One suit uses shallow search with extra endgame depth.",
+  "timing": "one CPU thread per game; a search target is soft; no wall-clock disqualification"
+}

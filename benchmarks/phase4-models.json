@@ -1,0 +1,5 @@
+{
+  "active": null,
+  "models": {},
+  "notes": "Set active to a model key (with path & sha256) after Colab SPV4 training; null falls back to upstream ziegler-lock.json models."
+}

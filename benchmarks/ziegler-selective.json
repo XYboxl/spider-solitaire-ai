@@ -1,0 +1,9 @@
+{
+  "upstream_commit": "ebdefd6dda58375d32a6bd1fbdbe94774e5ba582",
+  "arms": ["strong", "selective"],
+  "deals": [{"suits": 4, "first": 9700001, "count": 128}],
+  "dynamic_max_target_us": 1000000,
+  "limit": 5000,
+  "workers": 2,
+  "protocol": "Fresh four-suit strict paired pilot. Alternate the first arm by seed. Both use the same one-second soft target and the production Policy entry point. Record every review, completed paired world, override, action and outcome. Report all 128 pairs, paired bootstrap 95% interval and exact two-sided McNemar test. Preserve strong as the production default pending independent replication."
+}

@@ -1,0 +1,78 @@
+{
+  "seed": 130047,
+  "train_cards": 1300,
+  "validation_cards": 312,
+  "model": "3x3 convolution, 8 channels, ReLU, 2x2 average pool, linear softmax head per glyph",
+  "cnn_threshold": 0.995,
+  "validation": {
+    "cards": 312,
+    "correct": 190,
+    "wrong_accept": 0,
+    "rejected": 122,
+    "pair_mean_ms": 0.5435615384615385,
+    "pair_p99_ms": 0.7885939999999999,
+    "pair_max_ms": 1.4035
+  },
+  "held_out": {
+    "classic": {
+      "template": {
+        "cards": 468,
+        "correct": 125,
+        "wrong_accept": 28,
+        "rejected": 315,
+        "pair_mean_ms": 0.26637628205128205,
+        "pair_p99_ms": 0.6490439999999994,
+        "pair_max_ms": 1.1851
+      },
+      "cnn": {
+        "cards": 468,
+        "correct": 285,
+        "wrong_accept": 1,
+        "rejected": 182,
+        "pair_mean_ms": 0.5413373931623932,
+        "pair_p99_ms": 0.8757299999999999,
+        "pair_max_ms": 1.1239
+      }
+    },
+    "dailychallenge": {
+      "template": {
+        "cards": 468,
+        "correct": 0,
+        "wrong_accept": 0,
+        "rejected": 468,
+        "pair_mean_ms": 0.158941452991453,
+        "pair_p99_ms": 0.2835229999999999,
+        "pair_max_ms": 0.3313
+      },
+      "cnn": {
+        "cards": 468,
+        "correct": 0,
+        "wrong_accept": 23,
+        "rejected": 445,
+        "pair_mean_ms": 0.5438630341880342,
+        "pair_p99_ms": 0.9531359999999994,
+        "pair_max_ms": 1.418
+      }
+    },
+    "high_contrast": {
+      "template": {
+        "cards": 468,
+        "correct": 87,
+        "wrong_accept": 1,
+        "rejected": 380,
+        "pair_mean_ms": 0.14174807692307692,
+        "pair_p99_ms": 0.4674569999999998,
+        "pair_max_ms": 0.9393
+      },
+      "cnn": {
+        "cards": 468,
+        "correct": 161,
+        "wrong_accept": 5,
+        "rejected": 302,
+        "pair_mean_ms": 0.2854989316239316,
+        "pair_p99_ms": 0.762052,
+        "pair_max_ms": 1.3353
+      }
+    }
+  }
+}

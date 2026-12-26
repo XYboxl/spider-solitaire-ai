@@ -1,0 +1,907 @@
+{
+  "frames": 171,
+  "correct": 171,
+  "false_accepts": 0,
+  "rejections": {},
+  "read_mean_ms": 0.9870011695906434,
+  "read_p99_ms": 6.211680000000001,
+  "read_max_ms": 8.0859,
+  "upstream_traces": {
+    "source": "results\\ziegler-ranked\\deals.jsonl",
+    "games": 148,
+    "verified_frames": 26929,
+    "failed": 0,
+    "records": [
+      {
+        "suits": 4,
+        "seed": 9400001,
+        "checked_actions": 151,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400002,
+        "checked_actions": 111,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400003,
+        "checked_actions": 362,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400004,
+        "checked_actions": 243,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400005,
+        "checked_actions": 192,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400006,
+        "checked_actions": 366,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400007,
+        "checked_actions": 51,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400008,
+        "checked_actions": 142,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400009,
+        "checked_actions": 309,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400010,
+        "checked_actions": 171,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400011,
+        "checked_actions": 226,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400012,
+        "checked_actions": 277,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400013,
+        "checked_actions": 233,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400014,
+        "checked_actions": 183,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400015,
+        "checked_actions": 217,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400016,
+        "checked_actions": 499,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400017,
+        "checked_actions": 325,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400018,
+        "checked_actions": 99,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400019,
+        "checked_actions": 101,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400020,
+        "checked_actions": 56,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400021,
+        "checked_actions": 409,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400022,
+        "checked_actions": 68,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400023,
+        "checked_actions": 154,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400024,
+        "checked_actions": 385,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400025,
+        "checked_actions": 319,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400026,
+        "checked_actions": 183,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400027,
+        "checked_actions": 254,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400028,
+        "checked_actions": 209,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400029,
+        "checked_actions": 196,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400030,
+        "checked_actions": 64,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400031,
+        "checked_actions": 60,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400032,
+        "checked_actions": 346,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400033,
+        "checked_actions": 58,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400034,
+        "checked_actions": 308,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400035,
+        "checked_actions": 304,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400036,
+        "checked_actions": 70,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400037,
+        "checked_actions": 146,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400038,
+        "checked_actions": 148,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400039,
+        "checked_actions": 293,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400040,
+        "checked_actions": 64,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400041,
+        "checked_actions": 136,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400042,
+        "checked_actions": 187,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400043,
+        "checked_actions": 273,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400044,
+        "checked_actions": 43,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400045,
+        "checked_actions": 105,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400046,
+        "checked_actions": 118,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400047,
+        "checked_actions": 349,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400048,
+        "checked_actions": 79,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400049,
+        "checked_actions": 179,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400050,
+        "checked_actions": 68,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400051,
+        "checked_actions": 269,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400052,
+        "checked_actions": 38,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400053,
+        "checked_actions": 342,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400054,
+        "checked_actions": 95,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400055,
+        "checked_actions": 274,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400056,
+        "checked_actions": 330,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400057,
+        "checked_actions": 360,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400058,
+        "checked_actions": 107,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400059,
+        "checked_actions": 74,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400060,
+        "checked_actions": 259,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400061,
+        "checked_actions": 314,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400062,
+        "checked_actions": 82,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400063,
+        "checked_actions": 71,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400064,
+        "checked_actions": 258,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400065,
+        "checked_actions": 185,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400066,
+        "checked_actions": 138,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400067,
+        "checked_actions": 96,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400068,
+        "checked_actions": 496,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400069,
+        "checked_actions": 36,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400070,
+        "checked_actions": 122,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400071,
+        "checked_actions": 282,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400072,
+        "checked_actions": 103,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400073,
+        "checked_actions": 385,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400074,
+        "checked_actions": 93,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400075,
+        "checked_actions": 54,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400076,
+        "checked_actions": 181,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400077,
+        "checked_actions": 245,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400078,
+        "checked_actions": 289,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400079,
+        "checked_actions": 104,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400080,
+        "checked_actions": 97,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400081,
+        "checked_actions": 108,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400082,
+        "checked_actions": 132,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400083,
+        "checked_actions": 369,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400084,
+        "checked_actions": 103,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400085,
+        "checked_actions": 82,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400086,
+        "checked_actions": 112,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400087,
+        "checked_actions": 137,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400088,
+        "checked_actions": 46,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400089,
+        "checked_actions": 271,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400090,
+        "checked_actions": 91,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400091,
+        "checked_actions": 331,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400092,
+        "checked_actions": 125,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400093,
+        "checked_actions": 129,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400094,
+        "checked_actions": 97,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400095,
+        "checked_actions": 184,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400096,
+        "checked_actions": 328,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400097,
+        "checked_actions": 85,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400098,
+        "checked_actions": 306,
+        "won": true
+      },
+      {
+        "suits": 4,
+        "seed": 9400099,
+        "checked_actions": 85,
+        "won": false
+      },
+      {
+        "suits": 4,
+        "seed": 9400100,
+        "checked_actions": 103,
+        "won": false
+      },
+      {
+        "suits": 2,
+        "seed": 9400001,
+        "checked_actions": 221,
+        "won": true
+      },
+      {
+        "suits": 2,
+        "seed": 9400002,
+        "checked_actions": 157,
+        "won": true
+      },
+      {
+        "suits": 2,
+        "seed": 9400003,
+        "checked_actions": 264,
+        "won": true
+      },
+      {
+        "suits": 2,
+        "seed": 9400004,
+        "checked_actions": 152,
+        "won": true
+      },
+      {
+        "suits": 2,
+        "seed": 9400005,
+        "checked_actions": 199,
+        "won": true
+      },
+      {
+        "suits": 2,
+        "seed": 9400006,
+        "checked_actions": 223,
+        "won": true
+      },
+      {
+        "suits": 2,
+        "seed": 9400007,
+        "checked_actions": 163,
+        "won": true
+      },
+      {
+        "suits": 2,
+        "seed": 9400008,
+        "checked_actions": 112,
+        "won": false
+      },
+      {
+        "suits": 2,
+        "seed": 9400009,
+        "checked_actions": 209,
+        "won": true
+      },
+      {
+        "suits": 2,
+        "seed": 9400010,
+        "checked_actions": 179,
+        "won": true
+      },
+      {
+        "suits": 2,
+        "seed": 9400011,
+        "checked_actions": 236,
+        "won": true
+      },
+      {
+        "suits": 2,
+        "seed": 9400012,
+        "checked_actions": 247,
+        "won": true
+      },
+      {
+        "suits": 2,
+        "seed": 9400013,
+        "checked_actions": 83,
+        "won": false
+      },
+      {
+        "suits": 2,
+        "seed": 9400014,
+        "checked_actions": 169,
+        "won": true
+      },
+      {
+        "suits": 2,
+        "seed": 9400015,
+        "checked_actions": 85,
+        "won": false
+      },
+      {
+        "suits": 2,
+        "seed": 9400016,
+        "checked_actions": 270,
+        "won": true
+      },
+      {
+        "suits": 2,
+        "seed": 9400017,
+        "checked_actions": 181,
+        "won": true
+      },
+      {
+        "suits": 2,
+        "seed": 9400018,
+        "checked_actions": 207,
+        "won": true
+      },
+      {
+        "suits": 2,
+        "seed": 9400019,
+        "checked_actions": 304,
+        "won": true
+      },
+      {
+        "suits": 2,
+        "seed": 9400020,
+        "checked_actions": 228,
+        "won": true
+      },
+      {
+        "suits": 2,
+        "seed": 9400021,
+        "checked_actions": 267,
+        "won": true
+      },
+      {
+        "suits": 2,
+        "seed": 9400022,
+        "checked_actions": 57,
+        "won": false
+      },
+      {
+        "suits": 2,
+        "seed": 9400023,
+        "checked_actions": 355,
+        "won": true
+      },
+      {
+        "suits": 2,
+        "seed": 9400024,
+        "checked_actions": 191,
+        "won": true
+      },
+      {
+        "suits": 1,
+        "seed": 9400001,
+        "checked_actions": 115,
+        "won": true
+      },
+      {
+        "suits": 1,
+        "seed": 9400002,
+        "checked_actions": 143,
+        "won": true
+      },
+      {
+        "suits": 1,
+        "seed": 9400003,
+        "checked_actions": 167,
+        "won": true
+      },
+      {
+        "suits": 1,
+        "seed": 9400004,
+        "checked_actions": 121,
+        "won": true
+      },
+      {
+        "suits": 1,
+        "seed": 9400005,
+        "checked_actions": 136,
+        "won": true
+      },
+      {
+        "suits": 1,
+        "seed": 9400006,
+        "checked_actions": 160,
+        "won": true
+      },
+      {
+        "suits": 1,
+        "seed": 9400007,
+        "checked_actions": 54,
+        "won": false
+      },
+      {
+        "suits": 1,
+        "seed": 9400008,
+        "checked_actions": 124,
+        "won": true
+      },
+      {
+        "suits": 1,
+        "seed": 9400009,
+        "checked_actions": 138,
+        "won": true
+      },
+      {
+        "suits": 1,
+        "seed": 9400010,
+        "checked_actions": 115,
+        "won": true
+      },
+      {
+        "suits": 1,
+        "seed": 9400011,
+        "checked_actions": 138,
+        "won": true
+      },
+      {
+        "suits": 1,
+        "seed": 9400012,
+        "checked_actions": 112,
+        "won": true
+      },
+      {
+        "suits": 1,
+        "seed": 9400013,
+        "checked_actions": 54,
+        "won": false
+      },
+      {
+        "suits": 1,
+        "seed": 9400014,
+        "checked_actions": 136,
+        "won": true
+      },
+      {
+        "suits": 1,
+        "seed": 9400015,
+        "checked_actions": 137,
+        "won": true
+      },
+      {
+        "suits": 1,
+        "seed": 9400016,
+        "checked_actions": 144,
+        "won": true
+      },
+      {
+        "suits": 1,
+        "seed": 9400017,
+        "checked_actions": 164,
+        "won": true
+      },
+      {
+        "suits": 1,
+        "seed": 9400018,
+        "checked_actions": 137,
+        "won": true
+      },
+      {
+        "suits": 1,
+        "seed": 9400019,
+        "checked_actions": 136,
+        "won": true
+      },
+      {
+        "suits": 1,
+        "seed": 9400020,
+        "checked_actions": 146,
+        "won": true
+      },
+      {
+        "suits": 1,
+        "seed": 9400021,
+        "checked_actions": 119,
+        "won": true
+      },
+      {
+        "suits": 1,
+        "seed": 9400022,
+        "checked_actions": 146,
+        "won": true
+      },
+      {
+        "suits": 1,
+        "seed": 9400023,
+        "checked_actions": 140,
+        "won": true
+      },
+      {
+        "suits": 1,
+        "seed": 9400024,
+        "checked_actions": 148,
+        "won": true
+      }
+    ]
+  },
+  "above_normal": false,
+  "games_scheduler": false
+}

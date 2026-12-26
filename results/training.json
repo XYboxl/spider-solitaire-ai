@@ -1,0 +1,16 @@
+{
+  "games": 240,
+  "observations": 42352,
+  "seed_split": "train",
+  "teacher_route": 0,
+  "teacher_budget_us": 700,
+  "label": "14-step progress with terminal sets",
+  "stumps": 16,
+  "mlp": [
+    12,
+    8,
+    1
+  ],
+  "stump_train_mae": 5.190470528493048,
+  "mlp_train_mae": 3.7889950390807576
+}

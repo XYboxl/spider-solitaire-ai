@@ -1,0 +1,12 @@
+{
+  "upstream_commit": "ebdefd6dda58375d32a6bd1fbdbe94774e5ba582",
+  "arms": ["upstream", "ranked"],
+  "deals": [
+    {"suits":1,"first":9500001,"count":1000},
+    {"suits":2,"first":9500001,"count":1000}
+  ],
+  "dynamic_max_target_us": 250000,
+  "limit": 5000,
+  "workers": 1,
+  "protocol": "The identical frozen player used in the four-suit holdout, evaluated on one- and two-suit games; no model selection using these deals."
+}

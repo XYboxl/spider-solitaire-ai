@@ -1,0 +1,12 @@
+{
+  "mode": "strict-no-undo",
+  "rules": {"allow_empty_deal": false, "max_actions": 320},
+  "by_suit": {"1": 1, "2": 2, "4": 2},
+  "decision_budget_us": 1000,
+  "thread_priority": "above_normal",
+  "study": {"split": "test", "first_index": 3000, "games_per_suit": 1000},
+  "clock": "wall time from public observation to applied action and post-observation",
+  "threshold_ms_exclusive": 20,
+  "selection_data": ["results/dev-candidates", "results/strict", "results/release"],
+  "acceptance_scope": "all steps of the selected per-suit configuration"
+}

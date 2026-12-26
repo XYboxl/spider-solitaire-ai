@@ -1,0 +1,122 @@
+{
+  "config": {
+    "split": "test",
+    "start": 3000,
+    "games": 1000,
+    "limit": 320,
+    "budget_us": 1000,
+    "suits": [
+      4,
+      2,
+      1
+    ],
+    "routes": [
+      6
+    ],
+    "above_normal": true,
+    "undo": false,
+    "selected_routes": {
+      "1": 1,
+      "2": 2,
+      "4": 2
+    }
+  },
+  "dll_sha256": "cf6b035eae505b9c49295af680722be83b976b279e9153d4a8232b4076436946",
+  "groups": [
+    {
+      "suits": 4,
+      "route": 6,
+      "model_route": 2,
+      "n": 1000,
+      "win_rate": 0.012,
+      "mean_sets": 0.226,
+      "mean_steps": 224.158,
+      "mean_undos": 0.0,
+      "deadlock_rate": 0.036,
+      "outcomes": {
+        "limit": 387,
+        "loop": 565,
+        "deadlock": 36,
+        "win": 12
+      },
+      "policy": {
+        "mean_ms": 0.3579211346460978,
+        "p99_ms": 1.0085,
+        "max_ms": 39.8803,
+        "violations": 3
+      },
+      "step": {
+        "mean_ms": 0.35978387342856377,
+        "p99_ms": 1.0162,
+        "max_ms": 39.8833,
+        "violations": 3
+      }
+    },
+    {
+      "suits": 2,
+      "route": 6,
+      "model_route": 2,
+      "n": 1000,
+      "win_rate": 0.292,
+      "mean_sets": 3.11,
+      "mean_steps": 242.063,
+      "mean_undos": 0.0,
+      "deadlock_rate": 0.017,
+      "outcomes": {
+        "limit": 342,
+        "loop": 349,
+        "win": 292,
+        "deadlock": 17
+      },
+      "policy": {
+        "mean_ms": 0.48553117989944766,
+        "p99_ms": 1.0172,
+        "max_ms": 8.5921,
+        "violations": 0
+      },
+      "step": {
+        "mean_ms": 0.48783187021560503,
+        "p99_ms": 1.0268,
+        "max_ms": 8.5949,
+        "violations": 0
+      }
+    },
+    {
+      "suits": 1,
+      "route": 6,
+      "model_route": 1,
+      "n": 1000,
+      "win_rate": 0.654,
+      "mean_sets": 6.694,
+      "mean_steps": 225.373,
+      "mean_undos": 0.0,
+      "deadlock_rate": 0.006,
+      "outcomes": {
+        "win": 654,
+        "limit": 169,
+        "loop": 171,
+        "deadlock": 6
+      },
+      "policy": {
+        "mean_ms": 0.4578510655668603,
+        "p99_ms": 1.0205,
+        "max_ms": 7.3691,
+        "violations": 0
+      },
+      "step": {
+        "mean_ms": 0.4602254271807182,
+        "p99_ms": 1.0315,
+        "max_ms": 7.3719,
+        "violations": 0
+      }
+    }
+  ],
+  "acceptance": {
+    "threshold_ms": 20,
+    "comparison": "strictly less than",
+    "measured_steps": 691594,
+    "violations": 3,
+    "passed": false
+  },
+  "paired": []
+}

@@ -1,0 +1,53 @@
+{
+  "config": {
+    "split": "dev",
+    "start": 1200,
+    "games": 120,
+    "limit": 320,
+    "budget_us": 6000,
+    "suits": [
+      4
+    ],
+    "routes": [
+      4
+    ],
+    "above_normal": true
+  },
+  "dll_sha256": "d968f6329d5df474b7d050d567af2fe52a288873ed4638260708a14c3ffd832a",
+  "groups": [
+    {
+      "suits": 4,
+      "route": 4,
+      "n": 120,
+      "win_rate": 0.0,
+      "mean_sets": 0.08333333333333333,
+      "mean_steps": 198.575,
+      "deadlock_rate": 0.06666666666666667,
+      "outcomes": {
+        "loop": 71,
+        "deadlock": 8,
+        "limit": 41
+      },
+      "policy": {
+        "mean_ms": 1.1889495404758907,
+        "p99_ms": 2.7022,
+        "max_ms": 7.424,
+        "violations": 0
+      },
+      "step": {
+        "mean_ms": 1.190321301775148,
+        "p99_ms": 2.7042,
+        "max_ms": 7.4264,
+        "violations": 0
+      }
+    }
+  ],
+  "acceptance": {
+    "threshold_ms": 20,
+    "comparison": "strictly less than",
+    "measured_steps": 23829,
+    "violations": 0,
+    "passed": true
+  },
+  "paired": []
+}

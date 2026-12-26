@@ -1,0 +1,7 @@
+{
+  "name": "1suit-dev256",
+  "suits": 1,
+  "first": 9600001,
+  "count": 256,
+  "limit": 5000
+}

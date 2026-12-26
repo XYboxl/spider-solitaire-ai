@@ -1,0 +1,111 @@
+{
+  "config": {
+    "split": "dev",
+    "start": 2000,
+    "games": 100,
+    "limit": 320,
+    "budget_us": 1000,
+    "suits": [
+      4,
+      2,
+      1
+    ],
+    "routes": [
+      0
+    ],
+    "above_normal": true,
+    "undo": true
+  },
+  "dll_sha256": "cf6b035eae505b9c49295af680722be83b976b279e9153d4a8232b4076436946",
+  "groups": [
+    {
+      "suits": 4,
+      "route": 0,
+      "n": 100,
+      "win_rate": 0.0,
+      "mean_sets": 0.22,
+      "mean_steps": 262.08,
+      "mean_undos": 29.46,
+      "deadlock_rate": 0.03,
+      "outcomes": {
+        "limit": 48,
+        "loop": 49,
+        "deadlock": 3
+      },
+      "policy": {
+        "mean_ms": 0.43182217261904765,
+        "p99_ms": 1.3878,
+        "max_ms": 3.3565,
+        "violations": 0
+      },
+      "step": {
+        "mean_ms": 0.5387656707875458,
+        "p99_ms": 1.7128,
+        "max_ms": 3.6353,
+        "violations": 0
+      }
+    },
+    {
+      "suits": 2,
+      "route": 0,
+      "n": 100,
+      "win_rate": 0.22,
+      "mean_sets": 3.67,
+      "mean_steps": 291.1,
+      "mean_undos": 38.57,
+      "deadlock_rate": 0.0,
+      "outcomes": {
+        "limit": 53,
+        "loop": 25,
+        "win": 22
+      },
+      "policy": {
+        "mean_ms": 0.5000468739264857,
+        "p99_ms": 1.5223,
+        "max_ms": 4.6423,
+        "violations": 0
+      },
+      "step": {
+        "mean_ms": 0.6060992064582618,
+        "p99_ms": 1.9118,
+        "max_ms": 5.7412,
+        "violations": 0
+      }
+    },
+    {
+      "suits": 1,
+      "route": 0,
+      "n": 100,
+      "win_rate": 0.16,
+      "mean_sets": 5.43,
+      "mean_steps": 310.3,
+      "mean_undos": 47.52,
+      "deadlock_rate": 0.0,
+      "outcomes": {
+        "limit": 81,
+        "win": 16,
+        "loop": 3
+      },
+      "policy": {
+        "mean_ms": 0.5149379890428617,
+        "p99_ms": 1.6086,
+        "max_ms": 3.2586,
+        "violations": 0
+      },
+      "step": {
+        "mean_ms": 0.6427578053496616,
+        "p99_ms": 2.1006,
+        "max_ms": 4.1913,
+        "violations": 0
+      }
+    }
+  ],
+  "acceptance": {
+    "threshold_ms": 20,
+    "comparison": "strictly less than",
+    "measured_steps": 86348,
+    "violations": 0,
+    "passed": true
+  },
+  "paired": []
+}

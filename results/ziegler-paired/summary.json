@@ -1,0 +1,342 @@
+{
+  "reference": {
+    "upstream": "https://github.com/daniel-ziegler/spider",
+    "commit": "ebdefd6dda58375d32a6bd1fbdbe94774e5ba582",
+    "rustc": "rustc 1.88.0 (6b00bc388 2025-06-23)",
+    "dll": "spider_ziegler.dll",
+    "dll_sha256": "641062b1dd24bf84d3417fbe9f1cb339394c78e7b602caf2cc3c69e1f1c99a0e",
+    "bridge_sha256": "ab28080ca5cadb3b12676e5b773fcc2aa90a7c3c359aafe62aaa43b4739df7cb",
+    "baseline": "ziegler-lines.exe",
+    "baseline_sha256": "b659a35208d70d5681462a196a6397ad4918d392599cc468ea3684432d747170"
+  },
+  "local_engine_sha256": "cf6b035eae505b9c49295af680722be83b976b279e9153d4a8232b4076436946",
+  "dynamic_max_target_us": 250000,
+  "action_limit": 5000,
+  "schedule": [
+    [
+      4,
+      9300001,
+      100
+    ],
+    [
+      2,
+      9300001,
+      32
+    ],
+    [
+      1,
+      9300001,
+      32
+    ]
+  ],
+  "groups": [
+    {
+      "suits": 4,
+      "arm": "upstream",
+      "games": 100,
+      "wins": 39,
+      "win_rate": 0.39,
+      "wilson95": [
+        0.30016874006394645,
+        0.48796982954158996
+      ],
+      "mean_sets": 3.41,
+      "mean_steps": 190.76,
+      "mean_game_ms": 2086.890484,
+      "mean_think_ms": 10.862886950614058,
+      "p99_step_ms": 157.8742,
+      "max_step_ms": 419.5237,
+      "deadlock_rate": 0.02,
+      "endings": {
+        "give_up": 59,
+        "win": 39,
+        "deadlock": 2
+      },
+      "cached_steps": 13328,
+      "search_targets_ms": []
+    },
+    {
+      "suits": 4,
+      "arm": "adaptive",
+      "games": 100,
+      "wins": 35,
+      "win_rate": 0.35,
+      "wilson95": [
+        0.26364248243097743,
+        0.44745556703111766
+      ],
+      "mean_sets": 3.13,
+      "mean_steps": 189.11,
+      "mean_game_ms": 2622.189924,
+      "mean_think_ms": 13.759472741646464,
+      "p99_step_ms": 214.9646,
+      "max_step_ms": 612.9042,
+      "deadlock_rate": 0.02,
+      "endings": {
+        "give_up": 63,
+        "win": 35,
+        "deadlock": 2
+      },
+      "cached_steps": 13040,
+      "search_targets_ms": [
+        37.5,
+        87.5,
+        162.5,
+        250.0
+      ]
+    },
+    {
+      "suits": 4,
+      "arm": "legacy",
+      "games": 100,
+      "wins": 2,
+      "win_rate": 0.02,
+      "wilson95": [
+        0.005501967550162523,
+        0.07001179072854186
+      ],
+      "mean_sets": 0.33,
+      "mean_steps": 987.24,
+      "mean_game_ms": 1274.56542,
+      "mean_think_ms": 1.2518972033142903,
+      "p99_step_ms": 3.4839,
+      "max_step_ms": 267.4991,
+      "deadlock_rate": 0.02,
+      "endings": {
+        "loop": 83,
+        "limit": 13,
+        "deadlock": 2,
+        "win": 2
+      },
+      "cached_steps": 0,
+      "search_targets_ms": []
+    },
+    {
+      "suits": 2,
+      "arm": "upstream",
+      "games": 32,
+      "wins": 26,
+      "win_rate": 0.8125,
+      "wilson95": [
+        0.6469084479862455,
+        0.9111045531043387
+      ],
+      "mean_sets": 6.59375,
+      "mean_steps": 181.5625,
+      "mean_game_ms": 1425.193565625,
+      "mean_think_ms": 7.794570197764402,
+      "p99_step_ms": 104.7129,
+      "max_step_ms": 274.1989,
+      "deadlock_rate": 0.03125,
+      "endings": {
+        "give_up": 5,
+        "win": 26,
+        "deadlock": 1
+      },
+      "cached_steps": 3735,
+      "search_targets_ms": []
+    },
+    {
+      "suits": 2,
+      "arm": "adaptive",
+      "games": 32,
+      "wins": 24,
+      "win_rate": 0.75,
+      "wilson95": [
+        0.5789344100575601,
+        0.8674759908149071
+      ],
+      "mean_sets": 6.25,
+      "mean_steps": 178.0,
+      "mean_game_ms": 1392.3687125,
+      "mean_think_ms": 7.75590938102753,
+      "p99_step_ms": 110.6705,
+      "max_step_ms": 180.1914,
+      "deadlock_rate": 0.03125,
+      "endings": {
+        "give_up": 7,
+        "win": 24,
+        "deadlock": 1
+      },
+      "cached_steps": 3597,
+      "search_targets_ms": [
+        37.5,
+        87.5,
+        162.5,
+        250.0
+      ]
+    },
+    {
+      "suits": 2,
+      "arm": "legacy",
+      "games": 32,
+      "wins": 7,
+      "win_rate": 0.21875,
+      "wilson95": [
+        0.11023836252604396,
+        0.38754993649243025
+      ],
+      "mean_sets": 2.8125,
+      "mean_steps": 826.875,
+      "mean_game_ms": 869.010971875,
+      "mean_think_ms": 1.0204054308390023,
+      "p99_step_ms": 2.1175,
+      "max_step_ms": 5.1275,
+      "deadlock_rate": 0.03125,
+      "endings": {
+        "loop": 22,
+        "win": 7,
+        "limit": 2,
+        "deadlock": 1
+      },
+      "cached_steps": 0,
+      "search_targets_ms": []
+    },
+    {
+      "suits": 1,
+      "arm": "upstream",
+      "games": 32,
+      "wins": 27,
+      "win_rate": 0.84375,
+      "wilson95": [
+        0.6824585040247012,
+        0.9313557971749414
+      ],
+      "mean_sets": 6.96875,
+      "mean_steps": 119.9375,
+      "mean_game_ms": 14.9473625,
+      "mean_think_ms": 0.08267738745771533,
+      "p99_step_ms": 0.4871,
+      "max_step_ms": 0.828,
+      "deadlock_rate": 0.0,
+      "endings": {
+        "win": 27,
+        "give_up": 5
+      },
+      "cached_steps": 1336,
+      "search_targets_ms": []
+    },
+    {
+      "suits": 1,
+      "arm": "adaptive",
+      "games": 32,
+      "wins": 29,
+      "win_rate": 0.90625,
+      "wilson95": [
+        0.7578184527161265,
+        0.9675984487016329
+      ],
+      "mean_sets": 7.46875,
+      "mean_steps": 124.09375,
+      "mean_game_ms": 87.8892125,
+      "mean_think_ms": 0.65272476094615,
+      "p99_step_ms": 8.281,
+      "max_step_ms": 37.9792,
+      "deadlock_rate": 0.0,
+      "endings": {
+        "win": 29,
+        "give_up": 3
+      },
+      "cached_steps": 1647,
+      "search_targets_ms": [
+        37.5,
+        87.5,
+        162.5,
+        250.0
+      ]
+    },
+    {
+      "suits": 1,
+      "arm": "legacy",
+      "games": 32,
+      "wins": 23,
+      "win_rate": 0.71875,
+      "wilson95": [
+        0.5462549057408392,
+        0.8443541950225697
+      ],
+      "mean_sets": 6.5,
+      "mean_steps": 314.9375,
+      "mean_game_ms": 209.952940625,
+      "mean_think_ms": 0.6231383607858703,
+      "p99_step_ms": 1.4205,
+      "max_step_ms": 2.3959,
+      "deadlock_rate": 0.03125,
+      "endings": {
+        "win": 23,
+        "loop": 8,
+        "deadlock": 1
+      },
+      "cached_steps": 0,
+      "search_targets_ms": []
+    }
+  ],
+  "pairs": [
+    {
+      "suits": 4,
+      "arm": "adaptive",
+      "only_arm": 10,
+      "only_upstream": 14,
+      "diff": -0.04,
+      "paired_bootstrap95": [
+        -0.14,
+        0.05
+      ]
+    },
+    {
+      "suits": 4,
+      "arm": "legacy",
+      "only_arm": 0,
+      "only_upstream": 37,
+      "diff": -0.37,
+      "paired_bootstrap95": [
+        -0.47,
+        -0.28
+      ]
+    },
+    {
+      "suits": 2,
+      "arm": "adaptive",
+      "only_arm": 0,
+      "only_upstream": 2,
+      "diff": -0.0625,
+      "paired_bootstrap95": [
+        -0.15625,
+        0.0
+      ]
+    },
+    {
+      "suits": 2,
+      "arm": "legacy",
+      "only_arm": 0,
+      "only_upstream": 19,
+      "diff": -0.59375,
+      "paired_bootstrap95": [
+        -0.75,
+        -0.4375
+      ]
+    },
+    {
+      "suits": 1,
+      "arm": "adaptive",
+      "only_arm": 3,
+      "only_upstream": 1,
+      "diff": 0.0625,
+      "paired_bootstrap95": [
+        -0.0625,
+        0.1875
+      ]
+    },
+    {
+      "suits": 1,
+      "arm": "legacy",
+      "only_arm": 2,
+      "only_upstream": 6,
+      "diff": -0.125,
+      "paired_bootstrap95": [
+        -0.28125,
+        0.03125
+      ]
+    }
+  ]
+}

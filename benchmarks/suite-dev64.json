@@ -1,0 +1,7 @@
+{
+  "name": "dev64",
+  "suits": 4,
+  "first": 9600001,
+  "count": 64,
+  "limit": 5000
+}

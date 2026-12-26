@@ -1,0 +1,89 @@
+{
+  "reference": {
+    "upstream": "https://github.com/daniel-ziegler/spider",
+    "commit": "ebdefd6dda58375d32a6bd1fbdbe94774e5ba582",
+    "rustc": "rustc 1.88.0 (6b00bc388 2025-06-23)",
+    "dll": "spider_ziegler.dll",
+    "dll_sha256": "86c58029e9e132c0e42f834b7cfed4ce847c5e495ed71b36fb9f2969ccff8c56",
+    "bridge_sha256": "754a14529625a7b93f6d9fd411914b8cb93c8cd71c25439e369109ba4de24fa6",
+    "baseline": "ziegler-lines.exe",
+    "baseline_sha256": "8d795af7dca3340115e5a779cd054c1b502ab451f9cfd15e35d996d19e2fb4f4"
+  },
+  "schedule": [
+    [
+      4,
+      9500001,
+      1000
+    ]
+  ],
+  "groups": [
+    {
+      "arm": "upstream",
+      "suits": 4,
+      "games": 1000,
+      "wins": 366,
+      "win_rate": 0.366,
+      "wilson95": [
+        0.33670944194660435,
+        0.39631612932752436
+      ],
+      "mean_sets": 3.261,
+      "mean_steps": 197.67,
+      "mean_game_ms": 3638.7721302,
+      "mean_think_ms": 18.281881478156944,
+      "p99_step_ms": 255.772,
+      "max_step_ms": 1876.351,
+      "deadlock_rate": 0.003,
+      "endings": {
+        "give_up": 631,
+        "win": 366,
+        "deadlock": 3
+      },
+      "cached_steps": 139375,
+      "ranker_changes": 0
+    },
+    {
+      "arm": "ranked",
+      "suits": 4,
+      "games": 1000,
+      "wins": 387,
+      "win_rate": 0.387,
+      "wilson95": [
+        0.3572991740907023,
+        0.41756567332703315
+      ],
+      "mean_sets": 3.39,
+      "mean_steps": 203.422,
+      "mean_game_ms": 4894.4678361,
+      "mean_think_ms": 23.92022007577243,
+      "p99_step_ms": 321.647,
+      "max_step_ms": 1533.481,
+      "deadlock_rate": 0.003,
+      "endings": {
+        "give_up": 610,
+        "win": 387,
+        "deadlock": 3
+      },
+      "cached_steps": 145471,
+      "ranker_changes": 951
+    }
+  ],
+  "pairs": [
+    {
+      "suits": 4,
+      "arm": "ranked",
+      "only_arm": 49,
+      "only_upstream": 28,
+      "diff": 0.021,
+      "paired_bootstrap95": [
+        0.004,
+        0.038
+      ]
+    }
+  ],
+  "workers": 2,
+  "local_engine_sha256": "0b59a8b66adf1f6a26a274cf77f742fbd7a8004e70ea0f41e136da7e1ed23ab4",
+  "dynamic_max_target_us": 250000,
+  "model_sha256": "3116784a87c21739d8f64769130fa19074e4ad480eac32f31645f1d669c5a7ea",
+  "action_limit": 5000
+}

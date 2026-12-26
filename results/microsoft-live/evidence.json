@@ -1,0 +1,145 @@
+{
+  "game": "Microsoft Spider",
+  "suits": 4,
+  "undo": false,
+  "live_run_status": "incomplete",
+  "audit_status": "passed",
+  "won": true,
+  "terminal_screens": [
+    "victory_animation",
+    "congratulations"
+  ],
+  "execution_mismatches": 24,
+  "input_methods": {
+    "legacy": {
+      "inputs": 110,
+      "destination_mismatches": 24
+    },
+    "SendInput": {
+      "inputs": 300,
+      "destination_mismatches": 0
+    }
+  },
+  "final_move_by_rules": [
+    6,
+    0,
+    0
+  ],
+  "source_hashes": {
+    "events.jsonl": "94eb3bc96aebad4e25da90c0d0b3032d9bc7dee3cf8438243844488eb974f66c",
+    "opening-client.png": "65c75a24d51153c93c8cf30dbf438e01423c988aca4fa6b6ffe1855b7de5119f",
+    "last-client.png": "026c3081c32d6ec0bf35438fff53f224b92e21c95bd0a1b99e08a057acafd0ea",
+    "opening-window.png": "f511280bed7d2076a009d3be699d62ccc4939116f0edee4a91272f3b1467b624",
+    "congratulations.png": "0a28024a9d612f8ba7f93ca565bf011a468347e8906148dfd6c801f95e7e089a"
+  },
+  "opening_boards_match": true,
+  "opening": {
+    "hidden": [
+      5,
+      5,
+      5,
+      5,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "visible": [
+      [
+        14
+      ],
+      [
+        29
+      ],
+      [
+        28
+      ],
+      [
+        43
+      ],
+      [
+        3
+      ],
+      [
+        12
+      ],
+      [
+        3
+      ],
+      [
+        20
+      ],
+      [
+        11
+      ],
+      [
+        39
+      ]
+    ],
+    "stock": 50,
+    "done": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "suits": 4
+  },
+  "inputs_recorded": 410,
+  "live_confirmed": 409,
+  "actions_with_observed_outcome": 410,
+  "pending_requested": [
+    6,
+    0,
+    0
+  ],
+  "pending_observed": [
+    6,
+    0,
+    0
+  ],
+  "actual_destination_differs": false,
+  "source_column": 7,
+  "requested_destination": 1,
+  "observed_destination": 1,
+  "confirmed_deals": 5,
+  "sets": 8,
+  "remaining_stock_rows": 0,
+  "terminal_by_rules": true,
+  "last_board": {
+    "hidden": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "stock": 0,
+    "done": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "suits": 4
+  }
+}

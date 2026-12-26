@@ -1,0 +1,48 @@
+{
+  "source": "Microsoft Solitaire Collection / live Windows client",
+  "focus": {
+    "hwnd": 1903328,
+    "game_pid": 19792,
+    "foreground": true,
+    "active": true,
+    "keyboard_focus": true,
+    "ready": true
+  },
+  "status": "incomplete",
+  "reason": "no stable uniquely matching outcome for the pending input",
+  "verified_actions": 409,
+  "execution_mismatches": 24,
+  "deals": 5,
+  "sets": 7,
+  "undos": 0,
+  "pending": [
+    6,
+    0,
+    0
+  ],
+  "attempt_seconds": 156.019,
+  "last_phase": {
+    "phase": "verify",
+    "input_dispatched": true,
+    "read_before_ms": 167.5218,
+    "search": {
+      "budget_us": 37500,
+      "elapsed_us": 27,
+      "work": 2,
+      "beam": 300,
+      "depth": 14,
+      "tier": 3,
+      "cached": 0,
+      "candidates": 0,
+      "changed": 0,
+      "backend": "ranked"
+    },
+    "decide_ms": 0.383,
+    "pre_input_ms": 165.6034,
+    "input_attempted": true,
+    "input_ms": 541.38,
+    "read_retries": 49,
+    "last_read_error": "unrecognized collected king 1 of 8"
+  },
+  "trace_sha256": "94eb3bc96aebad4e25da90c0d0b3032d9bc7dee3cf8438243844488eb974f66c"
+}

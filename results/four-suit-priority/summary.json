@@ -1,0 +1,135 @@
+{
+  "config": {
+    "split": "test",
+    "start": 0,
+    "games": 1000,
+    "limit": 320,
+    "budget_us": 1000,
+    "suits": [
+      4
+    ],
+    "routes": [
+      0,
+      1,
+      2
+    ],
+    "above_normal": true
+  },
+  "dll_sha256": "6971c29a8183174dbd66a9690f647cbd8768475e98dee5ae6f622a35e00858fe",
+  "groups": [
+    {
+      "suits": 4,
+      "route": 0,
+      "n": 1000,
+      "win_rate": 0.013,
+      "mean_sets": 0.186,
+      "mean_steps": 227.395,
+      "deadlock_rate": 0.04,
+      "outcomes": {
+        "win": 13,
+        "limit": 401,
+        "loop": 546,
+        "deadlock": 40
+      },
+      "policy": {
+        "mean_ms": 0.3074394564524286,
+        "p99_ms": 1.0027,
+        "max_ms": 17.842,
+        "violations": 0
+      },
+      "step": {
+        "mean_ms": 0.3089123542734009,
+        "p99_ms": 1.0059,
+        "max_ms": 17.8448,
+        "violations": 0
+      }
+    },
+    {
+      "suits": 4,
+      "route": 1,
+      "n": 1000,
+      "win_rate": 0.009,
+      "mean_sets": 0.186,
+      "mean_steps": 227.526,
+      "deadlock_rate": 0.038,
+      "outcomes": {
+        "loop": 551,
+        "limit": 402,
+        "deadlock": 38,
+        "win": 9
+      },
+      "policy": {
+        "mean_ms": 0.31993094855093485,
+        "p99_ms": 1.003,
+        "max_ms": 44.2135,
+        "violations": 1
+      },
+      "step": {
+        "mean_ms": 0.32141549537195746,
+        "p99_ms": 1.0065,
+        "max_ms": 44.2168,
+        "violations": 1
+      }
+    },
+    {
+      "suits": 4,
+      "route": 2,
+      "n": 1000,
+      "win_rate": 0.012,
+      "mean_sets": 0.211,
+      "mean_steps": 223.857,
+      "deadlock_rate": 0.04,
+      "outcomes": {
+        "limit": 378,
+        "loop": 570,
+        "deadlock": 40,
+        "win": 12
+      },
+      "policy": {
+        "mean_ms": 0.32429589157363853,
+        "p99_ms": 1.0023,
+        "max_ms": 3.3344,
+        "violations": 0
+      },
+      "step": {
+        "mean_ms": 0.32573352676038725,
+        "p99_ms": 1.0054,
+        "max_ms": 3.3379,
+        "violations": 0
+      }
+    }
+  ],
+  "acceptance": {
+    "threshold_ms": 20,
+    "comparison": "strictly less than",
+    "measured_steps": 678778,
+    "violations": 1,
+    "passed": false
+  },
+  "paired": [
+    {
+      "suits": 4,
+      "route": 1,
+      "n": 1000,
+      "model_only": 3,
+      "baseline_only": 7,
+      "win_difference": -0.004,
+      "paired_bootstrap_95": [
+        -0.01,
+        0.002
+      ]
+    },
+    {
+      "suits": 4,
+      "route": 2,
+      "n": 1000,
+      "model_only": 10,
+      "baseline_only": 11,
+      "win_difference": -0.001,
+      "paired_bootstrap_95": [
+        -0.01,
+        0.008
+      ]
+    }
+  ]
+}

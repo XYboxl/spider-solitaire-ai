@@ -1,0 +1,7 @@
+{
+  "name": "1suit-holdout1000",
+  "suits": 1,
+  "first": 9500001,
+  "count": 1000,
+  "limit": 5000
+}

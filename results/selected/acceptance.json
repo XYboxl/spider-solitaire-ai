@@ -1,0 +1,10 @@
+{
+  "threshold_ms": 20,
+  "comparison": "strictly less than",
+  "measured_steps": 691594,
+  "violations": 3,
+  "passed": false,
+  "deals": 3000,
+  "max_ms": 39.8833,
+  "matches_loaded_dll": true
+}

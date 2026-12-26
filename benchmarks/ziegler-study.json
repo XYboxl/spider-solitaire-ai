@@ -1,0 +1,16 @@
+{
+  "upstream_commit": "ebdefd6dda58375d32a6bd1fbdbe94774e5ba582",
+  "upstream_player": "src/bin/lines.rs, LineConfig::for_suits(suits), no environment overrides",
+  "arms": ["upstream", "adaptive", "legacy"],
+  "rules": "strict no undo, no deals with empty columns, ordinary 104-card deals",
+  "limit": 5000,
+  "dynamic_max_target_us": 250000,
+  "legacy_budget_us": 1000,
+  "deals": [
+    {"suits":4,"first":9300001,"count":100},
+    {"suits":2,"first":9300001,"count":32},
+    {"suits":1,"first":9300001,"count":32}
+  ],
+  "metrics": ["wins", "paired difference", "paired 95% interval", "sets", "moves", "rule deadlocks", "give-ups", "step latency", "game time"],
+  "verification": "Compare every streamed upstream action with the original full-game function and replay every participant's trace in the C++ engine."
+}

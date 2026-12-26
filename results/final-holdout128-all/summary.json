@@ -1,0 +1,224 @@
+{
+  "suite": "holdout1000",
+  "schedule": [
+    [
+      4,
+      9500001,
+      128
+    ]
+  ],
+  "arm_budgets": {
+    "reference": 250000,
+    "reference-ranked": 250000,
+    "strong-fast": 250000,
+    "strong-max": 1500000
+  },
+  "threads": 0,
+  "workers": 1,
+  "reference": {
+    "upstream": "https://github.com/daniel-ziegler/spider",
+    "commit": "ebdefd6dda58375d32a6bd1fbdbe94774e5ba582",
+    "rustc": "rustc 1.88.0 (6b00bc388 2025-06-23)",
+    "dll": "spider_ziegler.dll",
+    "dll_sha256": "edf7921e9bf61bc9d9c4f65b35c1f09cccd40f5e136d6d3ba977193c2c40cef0",
+    "bridge_sha256": "fbf0ab560cbf2ad6671b6d00069a8764d803eb07228e8f3fc2e2fd629e228421",
+    "baseline": "ziegler-lines.exe",
+    "baseline_sha256": "8f02db921315e1012f3fa613f192be7ab51be8060d4e4bff27423f74adf11a84"
+  },
+  "engine": {
+    "rustc": "rustc 1.88.0 (6b00bc388 2025-06-23)",
+    "dll": "spider_engine.dll",
+    "dll_sha256": "123c4f17c8ca6161a18780e3b11da1d53391e0911c8db3bf22c171fe261cc5c8",
+    "bench": "spider_bench.exe",
+    "bench_sha256": "1cf7a9ea2f817e51093449a946a073dc70773ab96c0d4e7f7a474e48f2e774f4",
+    "sources": {
+      "engine_rs/src/bin/bench.rs": "5436dad5c2c8267cdb57b0eb99f2908666b27bde12a45f1991f9c29a8a7d3294",
+      "engine_rs/src/certify.rs": "f2ac974cdd537f0850ee6158dafc0f3003d9524d972be1c779cbbb905e659f97",
+      "engine_rs/src/endgame.rs": "75a7320030223e5999ef8e9e1fec3cb28788ebe2a790197ec353046ca5056a94",
+      "engine_rs/src/ffi.rs": "4b5f84dfab25d0f907bc891bb8738fd0c88598cd8300b81d866414ce8ec8e904",
+      "engine_rs/src/game.rs": "27f8bcc67aa4845e72fb4bcb0b47c9fbd3c88eadf54c3990fded144dc8f305f3",
+      "engine_rs/src/lib.rs": "c15711e73c00d259d60e4b448642689e8ae3c32213a9de0fae8187674998ce37",
+      "engine_rs/src/net.rs": "cbe846ae4b3de2f4610c7ca55be04d8a8f2f134d287c76a1c9a29934932f0370",
+      "engine_rs/src/player.rs": "21c05d83da9ad21bfe4d0f7ce9373c3a87c304ee115559d0126017e2694b97bf",
+      "engine_rs/src/ranker.rs": "51b797e4d3913b2eadd0f11d4c3138ede1d30a447e396aa28e9dbb1e0de5de4a",
+      "engine_rs/src/search.rs": "42a6d1fed69d37d4d793d954fb4718d99d919cc2629bc731470771dcb424552c",
+      "engine_rs/src/solver.rs": "9bdc4b9fafd56e2c7007b470c9cdbbc0fe7ff326601d19aabedfc47373c24dc4",
+      "engine_rs/src/state.rs": "7cc3af5f20572eb2acb15dc6e2cbda5ef1943d668736b5802f10ff8f75985e06",
+      "engine_rs/src/tests.rs": "309bdbb2e7ffb7c78d389d9016796247bf2fcb10cacfeb7308f2d388ecf3f633",
+      "engine_rs/src/worlds.rs": "99da7cce7df461cc05ab7205ab3244d217766f03df11393af095b1ca8dd03276"
+    }
+  },
+  "groups": [
+    {
+      "suits": 4,
+      "arm": "reference",
+      "games": 128,
+      "wins": 49,
+      "win_rate": 0.3828125,
+      "wilson_95": [
+        0.3031862585769025,
+        0.46926771554970104
+      ],
+      "mean_sets": 3.390625,
+      "mean_steps": 203.15625,
+      "mean_game_ms": 3740.2645625,
+      "mean_think_ms": 3726.76671875,
+      "outcomes": {
+        "give_up": 79,
+        "win": 49
+      },
+      "endgame_solved_games": 0,
+      "pruned_lost_total": 0,
+      "mean_worlds_per_call": 0.0,
+      "mean_rollouts_per_call": 0.0,
+      "stage_survival": {
+        "stock_le_40": 1.0,
+        "stock_le_30": 1.0,
+        "stock_le_20": 1.0,
+        "stock_le_10": 1.0,
+        "stock_le_0": 1.0,
+        "hidden_0": 0.3828125
+      }
+    },
+    {
+      "suits": 4,
+      "arm": "reference-ranked",
+      "games": 128,
+      "wins": 53,
+      "win_rate": 0.4140625,
+      "wilson_95": [
+        0.33245150577514415,
+        0.5006814085843652
+      ],
+      "mean_sets": 3.5859375,
+      "mean_steps": 211.9453125,
+      "mean_game_ms": 5025.43559375,
+      "mean_think_ms": 5010.898546875,
+      "outcomes": {
+        "give_up": 75,
+        "win": 53
+      },
+      "endgame_solved_games": 0,
+      "pruned_lost_total": 0,
+      "mean_worlds_per_call": 0.0,
+      "mean_rollouts_per_call": 0.0,
+      "stage_survival": {
+        "stock_le_40": 1.0,
+        "stock_le_30": 1.0,
+        "stock_le_20": 1.0,
+        "stock_le_10": 1.0,
+        "stock_le_0": 1.0,
+        "hidden_0": 0.4140625
+      }
+    },
+    {
+      "suits": 4,
+      "arm": "strong-fast",
+      "games": 128,
+      "wins": 54,
+      "win_rate": 0.421875,
+      "wilson_95": [
+        0.3398211233888366,
+        0.5084815260288991
+      ],
+      "mean_sets": 3.6015625,
+      "mean_steps": 211.5390625,
+      "mean_game_ms": 2414.0868046875003,
+      "mean_think_ms": 2380.7571875,
+      "outcomes": {
+        "give_up": 74,
+        "win": 54
+      },
+      "endgame_solved_games": 54,
+      "pruned_lost_total": 95,
+      "mean_worlds_per_call": 0.0,
+      "mean_rollouts_per_call": 0.0,
+      "stage_survival": {
+        "stock_le_40": 1.0,
+        "stock_le_30": 1.0,
+        "stock_le_20": 1.0,
+        "stock_le_10": 1.0,
+        "stock_le_0": 1.0,
+        "hidden_0": 0.421875
+      }
+    },
+    {
+      "suits": 4,
+      "arm": "strong-max",
+      "games": 128,
+      "wins": 48,
+      "win_rate": 0.375,
+      "wilson_95": [
+        0.29592429097646555,
+        0.4613599480919116
+      ],
+      "mean_sets": 3.3046875,
+      "mean_steps": 202.3515625,
+      "mean_game_ms": 32384.3632265625,
+      "mean_think_ms": 32348.8698359375,
+      "outcomes": {
+        "give_up": 80,
+        "win": 48
+      },
+      "endgame_solved_games": 48,
+      "pruned_lost_total": 39,
+      "mean_worlds_per_call": 31.857235003225114,
+      "mean_rollouts_per_call": 91.14771016985594,
+      "stage_survival": {
+        "stock_le_40": 1.0,
+        "stock_le_30": 1.0,
+        "stock_le_20": 1.0,
+        "stock_le_10": 1.0,
+        "stock_le_0": 1.0,
+        "hidden_0": 0.375
+      }
+    }
+  ],
+  "paired": [
+    {
+      "base": "reference",
+      "arm": "reference-ranked",
+      "n": 128,
+      "both_won": 45,
+      "both_lost": 71,
+      "cand_only": 8,
+      "base_only": 4,
+      "win_diff": 0.03125,
+      "paired_bootstrap_95": [
+        -0.0234375,
+        0.0859375
+      ],
+      "mcnemar_p": 0.3876953125
+    },
+    {
+      "base": "reference",
+      "arm": "strong-fast",
+      "n": 128,
+      "both_won": 36,
+      "both_lost": 61,
+      "cand_only": 18,
+      "base_only": 13,
+      "win_diff": 0.0390625,
+      "paired_bootstrap_95": [
+        -0.046875,
+        0.125
+      ],
+      "mcnemar_p": 0.47312965989112854
+    },
+    {
+      "base": "reference",
+      "arm": "strong-max",
+      "n": 128,
+      "both_won": 32,
+      "both_lost": 63,
+      "cand_only": 16,
+      "base_only": 17,
+      "win_diff": -0.0078125,
+      "paired_bootstrap_95": [
+        -0.09375,
+        0.078125
+      ],
+      "mcnemar_p": 1.0
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "groups": [
+    {
+      "suits": 4,
+      "first_difference_with_rows_left": "0",
+      "outcome": "ranked_only",
+      "games": 28
+    },
+    {
+      "suits": 4,
+      "first_difference_with_rows_left": "0",
+      "outcome": "same_result",
+      "games": 161
+    },
+    {
+      "suits": 4,
+      "first_difference_with_rows_left": "0",
+      "outcome": "upstream_only",
+      "games": 16
+    },
+    {
+      "suits": 4,
+      "first_difference_with_rows_left": "1",
+      "outcome": "ranked_only",
+      "games": 21
+    },
+    {
+      "suits": 4,
+      "first_difference_with_rows_left": "1",
+      "outcome": "same_result",
+      "games": 129
+    },
+    {
+      "suits": 4,
+      "first_difference_with_rows_left": "1",
+      "outcome": "upstream_only",
+      "games": 12
+    },
+    {
+      "suits": 4,
+      "first_difference_with_rows_left": "identical",
+      "outcome": "same",
+      "games": 633
+    }
+  ],
+  "examples": {
+    "4/upstream_only": {
+      "seed": 9500003,
+      "suits": 4,
+      "atomic_move": 188,
+      "remaining_stock_rows": 0,
+      "hidden_cards": 13,
+      "completed_suits": 3,
+      "upstream_move": [
+        7,
+        0,
+        2
+      ],
+      "ranked_move": [
+        4,
+        2,
+        7
+      ]
+    },
+    "4/ranked_only": {
+      "seed": 9500018,
+      "suits": 4,
+      "atomic_move": 106,
+      "remaining_stock_rows": 0,
+      "hidden_cards": 22,
+      "completed_suits": 0,
+      "upstream_move": [
+        7,
+        0,
+        1
+      ],
+      "ranked_move": [
+        1,
+        15,
+        6
+      ]
+    }
+  }
+}

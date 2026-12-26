@@ -1,0 +1,119 @@
+{
+  "reference": {
+    "upstream": "https://github.com/daniel-ziegler/spider",
+    "commit": "ebdefd6dda58375d32a6bd1fbdbe94774e5ba582",
+    "rustc": "rustc 1.88.0 (6b00bc388 2025-06-23)",
+    "dll": "spider_ziegler.dll",
+    "dll_sha256": "924f2c28442c669ff96eb670fe915751869e89c7d177f547adfc83e524a5374e",
+    "bridge_sha256": "754a14529625a7b93f6d9fd411914b8cb93c8cd71c25439e369109ba4de24fa6",
+    "baseline": "ziegler-lines.exe",
+    "baseline_sha256": "b98d00e73c7b911a85a32892d402567599d795198def86af8d8c8d38e1d3a07b"
+  },
+  "schedule": [
+    [
+      4,
+      9700001,
+      128
+    ]
+  ],
+  "groups": [
+    {
+      "arm": "strong",
+      "suits": 4,
+      "games": 128,
+      "wins": 50,
+      "win_rate": 0.390625,
+      "wilson95": [
+        0.31047019100495976,
+        0.47715351817986995
+      ],
+      "mean_sets": 3.4296875,
+      "mean_steps": 200.375,
+      "mean_game_ms": 5204.3028625,
+      "mean_think_ms": 25.808414134110787,
+      "p99_step_ms": 370.706,
+      "max_step_ms": 1732.4,
+      "deadlock_rate": 0.0078125,
+      "endings": {
+        "win": 50,
+        "give_up": 77,
+        "deadlock": 1
+      },
+      "cached_steps": 18201,
+      "ranker_changes": 103,
+      "review": {
+        "opportunities": 0,
+        "reviews": 0,
+        "by_event": {},
+        "contested": 0,
+        "worlds": 0,
+        "rollouts": 0,
+        "six_worlds_or_more": 0,
+        "overrides": 0,
+        "games_with_override": 0,
+        "review_time_s": 0.0
+      }
+    },
+    {
+      "arm": "selective",
+      "suits": 4,
+      "games": 128,
+      "wins": 50,
+      "win_rate": 0.390625,
+      "wilson95": [
+        0.31047019100495976,
+        0.47715351817986995
+      ],
+      "mean_sets": 3.4296875,
+      "mean_steps": 200.375,
+      "mean_game_ms": 6421.02114140625,
+      "mean_think_ms": 31.854711125364435,
+      "p99_step_ms": 500.561,
+      "max_step_ms": 1996.955,
+      "deadlock_rate": 0.0078125,
+      "endings": {
+        "win": 50,
+        "give_up": 77,
+        "deadlock": 1
+      },
+      "cached_steps": 18038,
+      "ranker_changes": 103,
+      "review": {
+        "opportunities": 460,
+        "reviews": 460,
+        "by_event": {
+          "flip": 207,
+          "deal": 253
+        },
+        "contested": 221,
+        "worlds": 2200,
+        "rollouts": 5355,
+        "six_worlds_or_more": 105,
+        "overrides": 0,
+        "games_with_override": 0,
+        "review_time_s": 164.020748
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "suits": 4,
+      "arm": "selective",
+      "only_arm": 0,
+      "diff": 0.0,
+      "paired_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "base": "strong",
+      "only_base": 0,
+      "exact_mcnemar_p": 1.0,
+      "identical_traces": 128
+    }
+  ],
+  "workers": 2,
+  "local_engine_sha256": "0b59a8b66adf1f6a26a274cf77f742fbd7a8004e70ea0f41e136da7e1ed23ab4",
+  "dynamic_max_target_us": 1000000,
+  "model_sha256": "3116784a87c21739d8f64769130fa19074e4ad480eac32f31645f1d669c5a7ea",
+  "action_limit": 5000
+}

@@ -1,0 +1,51 @@
+{
+  "reference": {
+    "commit": "ebdefd6dda58375d32a6bd1fbdbe94774e5ba582"
+  },
+  "schedule": [
+    [
+      4,
+      9500001,
+      1000
+    ]
+  ],
+  "groups": [
+    {
+      "arm": "student",
+      "suits": 4,
+      "games": 1000,
+      "wins": 1,
+      "win_rate": 0.001,
+      "wilson95": [
+        0.0001765463706260846,
+        0.005642558597957719
+      ],
+      "mean_sets": 0.035,
+      "mean_steps": 1035.425,
+      "mean_game_ms": 540.0551092,
+      "mean_think_ms": 0.4657162662868414,
+      "p99_step_ms": 1.84,
+      "deadlock_rate": 0.055,
+      "endings": {
+        "give_up": 841,
+        "deadlock": 55,
+        "limit": 103,
+        "win": 1
+      }
+    }
+  ],
+  "paired": {
+    "teacher_wins": 387,
+    "student_only": 0,
+    "teacher_only": 386,
+    "diff": -0.386,
+    "paired_bootstrap95": [
+      -0.417,
+      -0.356
+    ]
+  },
+  "model_sha256": "58ac1ef98c96806925c1a461919d9a4f58de026679690709b9bdcd5db1a44296",
+  "teacher_archive_sha256": "5d279a95bacbc2fd6d666cad909832a1e27f20e383abf559b3ae8c357f8ebd02",
+  "action_limit": 5000,
+  "engine_sha256": "0b59a8b66adf1f6a26a274cf77f742fbd7a8004e70ea0f41e136da7e1ed23ab4"
+}

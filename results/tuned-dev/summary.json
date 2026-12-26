@@ -1,0 +1,95 @@
+{
+  "config": {
+    "split": "dev",
+    "start": 700,
+    "games": 200,
+    "limit": 320,
+    "budget_us": 1000,
+    "suits": [
+      4
+    ],
+    "routes": [
+      0,
+      3
+    ],
+    "above_normal": true
+  },
+  "dll_sha256": "539e4b089b91195882200f2544335a995cc2d6a7e6b3bdfa8e8fd710b02c2468",
+  "groups": [
+    {
+      "suits": 4,
+      "route": 0,
+      "n": 200,
+      "win_rate": 0.02,
+      "mean_sets": 0.31,
+      "mean_steps": 220.955,
+      "deadlock_rate": 0.05,
+      "outcomes": {
+        "loop": 116,
+        "limit": 70,
+        "win": 4,
+        "deadlock": 10
+      },
+      "policy": {
+        "mean_ms": 0.3472066054173927,
+        "p99_ms": 1.0057,
+        "max_ms": 44.8049,
+        "violations": 3
+      },
+      "step": {
+        "mean_ms": 0.3490845715190876,
+        "p99_ms": 1.0106,
+        "max_ms": 44.8077,
+        "violations": 3
+      }
+    },
+    {
+      "suits": 4,
+      "route": 3,
+      "n": 200,
+      "win_rate": 0.005,
+      "mean_sets": 0.23,
+      "mean_steps": 207.86,
+      "deadlock_rate": 0.03,
+      "outcomes": {
+        "loop": 124,
+        "limit": 69,
+        "win": 1,
+        "deadlock": 6
+      },
+      "policy": {
+        "mean_ms": 0.34310763013566825,
+        "p99_ms": 1.0034,
+        "max_ms": 26.03,
+        "violations": 2
+      },
+      "step": {
+        "mean_ms": 0.3446586428365246,
+        "p99_ms": 1.007,
+        "max_ms": 26.0336,
+        "violations": 2
+      }
+    }
+  ],
+  "acceptance": {
+    "threshold_ms": 20,
+    "comparison": "strictly less than",
+    "measured_steps": 85763,
+    "violations": 5,
+    "passed": false
+  },
+  "paired": [
+    {
+      "suits": 4,
+      "route": 3,
+      "n": 200,
+      "model_only": 1,
+      "baseline_only": 4,
+      "win_difference": -0.015,
+      "paired_bootstrap_95": [
+        -0.04,
+        0.005
+      ]
+    }
+  ]
+}

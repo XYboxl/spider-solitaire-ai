@@ -1,0 +1,9 @@
+{
+  "upstream_commit": "ebdefd6dda58375d32a6bd1fbdbe94774e5ba582",
+  "arms": ["strong", "wide"],
+  "deals": [{"suits": 4, "first": 9800001, "count": 256}],
+  "dynamic_max_target_us": 1000000,
+  "limit": 5000,
+  "workers": 2,
+  "protocol": "New strict four-suit paired pilot. Use the current strong ranker as the opponent, alternating order per seed. Both arms use the one-second soft target. Wide uses the published one-step-expectimax analysis configuration with 20-step lines, 4-step replanning, 3 predeal splits and beam 300 or 600 while two or more stock rows remain. With one or zero rows use the same ranked configuration as strong. Record all traces and timings. Use paired bootstrap intervals and the exact two-sided McNemar test. A positive pilot requires independent confirmation before switching the default."
+}

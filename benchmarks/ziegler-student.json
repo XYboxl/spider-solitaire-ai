@@ -1,0 +1,15 @@
+{
+  "source": "results/ziegler-ranked",
+  "teacher": "ranked",
+  "validation_seed_modulo": 5,
+  "hidden_units": 24,
+  "negatives_per_decision": 3,
+  "epochs": 16,
+  "learning_rate": 0.035,
+  "rng_seed": 66021,
+  "test_source": "results/ziegler-holdout",
+  "test_suits": 4,
+  "test_first": 9500001,
+  "test_count": 1000,
+  "protocol": "Train once on development expert trajectories. Hold out all games whose seed is divisible by five across all suit counts for action imitation evaluation. Evaluate the independent four-suit test deck using only public observations and 5000 forward steps. Compare the standalone student to the archived teacher on exactly the same decks."
+}

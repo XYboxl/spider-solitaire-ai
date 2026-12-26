@@ -1,0 +1,95 @@
+{
+  "upstream_commit": "ebdefd6dda58375d32a6bd1fbdbe94774e5ba582",
+  "verified_openings": 3000,
+  "verified_trajectories": 6000,
+  "verified_actions": 1003157,
+  "suits": [
+    {
+      "suits": 1,
+      "games": 1000,
+      "upstream_wins": 843,
+      "strong_wins": 898,
+      "upstream_win_rate": 0.843,
+      "strong_win_rate": 0.898,
+      "strong_wilson95": [
+        0.8776930354303459,
+        0.9152608648151525
+      ],
+      "gain": 0.055,
+      "paired_ci": [
+        0.033,
+        0.077
+      ],
+      "strong_only": 91,
+      "upstream_only": 36,
+      "strong_mean_sets": 7.442,
+      "strong_mean_steps": 124.184,
+      "upstream_mean_game_s": 0.0282499612,
+      "strong_mean_game_s": 0.14516857060000002,
+      "strong_mean_think_ms": 1.0827197571690645,
+      "strong_p99_step_ms": 14.317,
+      "strong_max_step_ms": 168.795,
+      "strong_deadlock_rate": 0.002,
+      "ranker_changes": 0,
+      "cached_steps": 51270
+    },
+    {
+      "suits": 2,
+      "games": 1000,
+      "upstream_wins": 687,
+      "strong_wins": 687,
+      "upstream_win_rate": 0.687,
+      "strong_win_rate": 0.687,
+      "strong_wilson95": [
+        0.6575897312800109,
+        0.7149790610463916
+      ],
+      "gain": 0.0,
+      "paired_ci": [
+        0.0,
+        0.0
+      ],
+      "strong_only": 0,
+      "upstream_only": 0,
+      "strong_mean_sets": 5.977,
+      "strong_mean_steps": 176.661,
+      "upstream_mean_game_s": 2.0612953825,
+      "strong_mean_game_s": 2.0711033766,
+      "strong_mean_think_ms": 11.635178331722917,
+      "strong_p99_step_ms": 157.381,
+      "strong_max_step_ms": 639.014,
+      "strong_deadlock_rate": 0.001,
+      "ranker_changes": 0,
+      "cached_steps": 113931
+    },
+    {
+      "suits": 4,
+      "games": 1000,
+      "upstream_wins": 366,
+      "strong_wins": 387,
+      "upstream_win_rate": 0.366,
+      "strong_win_rate": 0.387,
+      "strong_wilson95": [
+        0.3572991740907023,
+        0.41756567332703315
+      ],
+      "gain": 0.021,
+      "paired_ci": [
+        0.004,
+        0.038
+      ],
+      "strong_only": 49,
+      "upstream_only": 28,
+      "strong_mean_sets": 3.39,
+      "strong_mean_steps": 203.422,
+      "upstream_mean_game_s": 3.6387721302,
+      "strong_mean_game_s": 4.8944678361,
+      "strong_mean_think_ms": 23.92022007577243,
+      "strong_p99_step_ms": 321.647,
+      "strong_max_step_ms": 1533.481,
+      "strong_deadlock_rate": 0.003,
+      "ranker_changes": 951,
+      "cached_steps": 145471
+    }
+  ]
+}

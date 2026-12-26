@@ -1,0 +1,133 @@
+{
+  "commit": "ebdefd6dda58375d32a6bd1fbdbe94774e5ba582",
+  "games": 8,
+  "binary_sha256": "c3dcb3a89d529403bce26b08b0a526f1ef1a06ede8f0cff9571f30e3c64ef381",
+  "model_sha256": "a46428befa8b355892d33b9f0852db0dfa1c824cb5cbc7ae30a81808bfff3e40",
+  "wins": {
+    "web": 4,
+    "strong": 1,
+    "line": 2,
+    "web_analysis_line": 4
+  },
+  "mean_game_s": {
+    "web": 277.511625,
+    "strong": 3.4567443250000003,
+    "line": 2.9669937875
+  },
+  "web_only": 3,
+  "strong_only": 0,
+  "deals": [
+    {
+      "suits": 4,
+      "seed": 9500001,
+      "deck_sha256": "76c29d503a37c87d807d44dfeb1a61435b8950638485c6c080a3a1b0b68f8b9d",
+      "web_win": false,
+      "web_analysis_line_win": false,
+      "strong_win": false,
+      "line_win": false,
+      "web_ms": 108190,
+      "strong_ms": 2089.9826,
+      "line_ms": 2017.4054,
+      "web_world_rollouts": 3536,
+      "web_move_hash": "3deeba15"
+    },
+    {
+      "suits": 4,
+      "seed": 9500002,
+      "deck_sha256": "50c8b98357bb3d947c55ba59ac892c329689dcc42c847317478e4d5fa59c86a8",
+      "web_win": false,
+      "web_analysis_line_win": false,
+      "strong_win": false,
+      "line_win": false,
+      "web_ms": 271141,
+      "strong_ms": 2913.1435,
+      "line_ms": 1696.8547,
+      "web_world_rollouts": 4688,
+      "web_move_hash": "eacc1bf2"
+    },
+    {
+      "suits": 4,
+      "seed": 9500003,
+      "deck_sha256": "a07f6f0bc227ca678906c3372d8b2cff020a464ef2251ed43903649a23a6c62c",
+      "web_win": false,
+      "web_analysis_line_win": false,
+      "strong_win": false,
+      "line_win": true,
+      "web_ms": 120151,
+      "strong_ms": 2658.846,
+      "line_ms": 2143.0253,
+      "web_world_rollouts": 4912,
+      "web_move_hash": "f784a868"
+    },
+    {
+      "suits": 4,
+      "seed": 9500004,
+      "deck_sha256": "4f5fbc6e14661b94e9073756c197304dbb66fa2552e4214b66a489b9d36e894d",
+      "web_win": true,
+      "web_analysis_line_win": true,
+      "strong_win": false,
+      "line_win": false,
+      "web_ms": 494430,
+      "strong_ms": 1522.043,
+      "line_ms": 1188.5265,
+      "web_world_rollouts": 7040,
+      "web_move_hash": "866adcda"
+    },
+    {
+      "suits": 4,
+      "seed": 9500005,
+      "deck_sha256": "9207017b26037141cdd67ab9881d9cd7edbfc18c03442edf0e229e66dcafddc7",
+      "web_win": true,
+      "web_analysis_line_win": true,
+      "strong_win": false,
+      "line_win": false,
+      "web_ms": 472182,
+      "strong_ms": 6571.2937,
+      "line_ms": 5883.1997,
+      "web_world_rollouts": 7872,
+      "web_move_hash": "c25afaa9"
+    },
+    {
+      "suits": 4,
+      "seed": 9500006,
+      "deck_sha256": "43f0a817fdb2cf040aa987664dcd7daeb791f88cd0516d0d0b5c9f1a87b883d9",
+      "web_win": true,
+      "web_analysis_line_win": true,
+      "strong_win": true,
+      "line_win": true,
+      "web_ms": 435106,
+      "strong_ms": 10117.3939,
+      "line_ms": 9770.6616,
+      "web_world_rollouts": 6832,
+      "web_move_hash": "6b8e9f48"
+    },
+    {
+      "suits": 4,
+      "seed": 9500007,
+      "deck_sha256": "8f7cad2d3ce6e92dd0c2d74dccc6a939ca0bd45b88cb1ba3b8cbaeccab803579",
+      "web_win": true,
+      "web_analysis_line_win": true,
+      "strong_win": false,
+      "line_win": false,
+      "web_ms": 280996,
+      "strong_ms": 1222.3701,
+      "line_ms": 743.6773,
+      "web_world_rollouts": 7040,
+      "web_move_hash": "996f83a1"
+    },
+    {
+      "suits": 4,
+      "seed": 9500008,
+      "deck_sha256": "d0e0dc2247c2d624e00d58ffac6475a878c7dc8464505bf0472927b10b91fe26",
+      "web_win": false,
+      "web_analysis_line_win": false,
+      "strong_win": false,
+      "line_win": false,
+      "web_ms": 37897,
+      "strong_ms": 558.8818,
+      "line_ms": 292.5998,
+      "web_world_rollouts": 2672,
+      "web_move_hash": "331aefb6"
+    }
+  ]
+}

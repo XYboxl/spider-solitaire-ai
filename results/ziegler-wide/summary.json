@@ -1,0 +1,100 @@
+{
+  "reference": {
+    "upstream": "https://github.com/daniel-ziegler/spider",
+    "commit": "ebdefd6dda58375d32a6bd1fbdbe94774e5ba582",
+    "rustc": "rustc 1.88.0 (6b00bc388 2025-06-23)",
+    "dll": "spider_ziegler.dll",
+    "dll_sha256": "6a5aaca58414d1627e290788fe14969623d50c2fc6f5824e601f15ff71ed3e94",
+    "bridge_sha256": "fbf0ab560cbf2ad6671b6d00069a8764d803eb07228e8f3fc2e2fd629e228421",
+    "baseline": "ziegler-lines.exe",
+    "baseline_sha256": "9976b0d5cbc65033f20efcc01e2f6bbed0ae9e88dcc2044461eeab41ca8db549"
+  },
+  "schedule": [
+    [
+      4,
+      9800001,
+      256
+    ]
+  ],
+  "groups": [
+    {
+      "arm": "strong",
+      "suits": 4,
+      "games": 256,
+      "wins": 109,
+      "win_rate": 0.42578125,
+      "wilson95": [
+        0.3667475296970553,
+        0.4870094489911599
+      ],
+      "mean_sets": 3.6796875,
+      "mean_steps": 208.33984375,
+      "mean_game_ms": 5203.7690765625,
+      "mean_think_ms": 24.83291130184375,
+      "p99_step_ms": 348.632,
+      "max_step_ms": 1224.937,
+      "deadlock_rate": 0.015625,
+      "endings": {
+        "give_up": 143,
+        "win": 109,
+        "deadlock": 4
+      },
+      "cached_steps": 38183,
+      "ranker_changes": 274,
+      "search_tiers": {
+        "3": 9269,
+        "5": 6026
+      }
+    },
+    {
+      "arm": "wide",
+      "suits": 4,
+      "games": 256,
+      "wins": 102,
+      "win_rate": 0.3984375,
+      "wilson95": [
+        0.3403930035879256,
+        0.4594849672485793
+      ],
+      "mean_sets": 3.48046875,
+      "mean_steps": 202.47265625,
+      "mean_game_ms": 4522.398424609375,
+      "mean_think_ms": 22.18854216682056,
+      "p99_step_ms": 351.13,
+      "max_step_ms": 1925.203,
+      "deadlock_rate": 0.01171875,
+      "endings": {
+        "give_up": 151,
+        "win": 102,
+        "deadlock": 3
+      },
+      "cached_steps": 36992,
+      "ranker_changes": 256,
+      "search_tiers": {
+        "6": 9295,
+        "5": 5697
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "suits": 4,
+      "arm": "wide",
+      "only_arm": 32,
+      "diff": -0.02734375,
+      "paired_bootstrap95": [
+        -0.09375,
+        0.03515625
+      ],
+      "base": "strong",
+      "only_base": 39,
+      "exact_mcnemar_p": 0.4766877934342755,
+      "identical_traces": 14
+    }
+  ],
+  "workers": 2,
+  "local_engine_sha256": "0b59a8b66adf1f6a26a274cf77f742fbd7a8004e70ea0f41e136da7e1ed23ab4",
+  "dynamic_max_target_us": 1000000,
+  "model_sha256": "3116784a87c21739d8f64769130fa19074e4ad480eac32f31645f1d669c5a7ea",
+  "action_limit": 5000
+}

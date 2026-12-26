@@ -1,0 +1,11 @@
+{
+  "comparison": "Scheduling intervention with the same frozen per-suit policies and decision budget",
+  "models": {"1": 1, "2": 2, "4": 2},
+  "rules": {"undo": false, "allow_empty_deal": false, "max_actions": 320},
+  "decision_budget_us": 1000,
+  "scheduler": "Windows MMCSS Games, default relative priority, scoped to the calling thread",
+  "test": {"split": "test", "first_index": 4000, "games_per_suit": 1000},
+  "threshold_ms_exclusive": 20,
+  "reference": "results/selected/summary.json",
+  "expected_endpoints": ["rules-step latency", "win rate", "throughput"]
+}

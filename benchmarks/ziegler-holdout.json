@@ -1,0 +1,9 @@
+{
+  "upstream_commit": "ebdefd6dda58375d32a6bd1fbdbe94774e5ba582",
+  "arms": ["upstream", "ranked"],
+  "deals": [{"suits": 4, "first": 9500001, "count": 1000}],
+  "dynamic_max_target_us": 250000,
+  "limit": 5000,
+  "workers": 2,
+  "protocol": "Frozen four-suit confirmatory set. Each seed is evaluated in both arms. Counterbalance order across seeds. Check streamed upstream trace against original lines::play on a systematic 2% sample in addition to all prior comparison traces. Independently replay all action traces."
+}
